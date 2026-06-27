@@ -1,0 +1,6 @@
+interface:
+  display_name: "WeChat Card Image Workflow"
+  short_description: "Generate structured WeChat knowledge card-image plans and image prompts."
+  default_prompt: "Use this skill to turn a topic, notes, PDF, link, or long-form source into a focused set of WeChat knowledge card images with short in-image copy, layout structure, visual metaphor, and image-generation prompts. Keep the output limited to card-image planning and QA."
+policy:
+  allow_implicit_invocation: true

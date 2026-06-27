@@ -1,0 +1,12 @@
+[project]
+name = "wechat-card-image-workflow-skill"
+version = "1.0.0"
+description = "A narrow-scope Skill for planning WeChat knowledge card images and image-generation prompts."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Jianrui" }]
+keywords = ["skill", "wechat", "card-image", "prompt", "visual-design"]
+
+[tool.ruff]
+line-length = 100
